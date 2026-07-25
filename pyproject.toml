@@ -1,0 +1,14 @@
+[project]
+name = "logrot-cli"
+version = "0.1.0"
+description = "Rotate nginx access logs by size and gzip the closed files."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Logan Foster" }]
+license = { text = "MIT" }
+
+[project.scripts]
+logrot = "logrot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["logrot*"]
