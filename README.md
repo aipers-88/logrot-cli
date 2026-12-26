@@ -69,3 +69,6 @@ python -m unittest discover -s tests -v
 
 The suite builds throwaway directories under `tempfile`, so it never touches
 real nginx logs. Retention is covered for `--keep 0` and repeated passes.
+
+Run it hourly from cron; a pass exits non-zero only on real failures, so a
+wrapper can alert on the exit status alone.
